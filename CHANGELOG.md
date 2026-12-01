@@ -1,5 +1,17 @@
 # Changelog
 
+## [4.0.0](https://github.com/jcamp-code/RazorLight/compare/v3.0.0...v4.0.0) (2026-12-01)
+
+
+### ⚠ BREAKING CHANGES
+
+* jcamp.RazorLight now requires Microsoft.CodeAnalysis 5.x.
+
+### ✨ Features
+
+* Strong-name the RazorLight assembly ([#4](https://github.com/jcamp-code/RazorLight/issues/4)) ([143e4f7](https://github.com/jcamp-code/RazorLight/commit/143e4f75ab22ab044624e182e8406c5820f43167))
+* Target .NET 10 and move to Roslyn 5 ([#3](https://github.com/jcamp-code/RazorLight/issues/3)) ([e6db281](https://github.com/jcamp-code/RazorLight/commit/e6db281d5379b1580a536e17ba96742d275f2fca))
+
 ## [3.0.0](https://github.com/jcamp-code/RazorLight/compare/v2.3.1...v3.0.0) (2025-10-19)
 
 
