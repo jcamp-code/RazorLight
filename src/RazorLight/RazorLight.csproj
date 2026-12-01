@@ -56,5 +56,9 @@
     <None Include="../../assets/razorlight_logo_64x64.png" Pack="true" Visible="false" PackagePath=""/>
   </ItemGroup>
 
+  <PropertyGroup>
+    <SignAssembly>true</SignAssembly>
+    <AssemblyOriginatorKeyFile>../../RazorLight.snk</AssemblyOriginatorKeyFile>
+  </PropertyGroup>
 
 </Project>

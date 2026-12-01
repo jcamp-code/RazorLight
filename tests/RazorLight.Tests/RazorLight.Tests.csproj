@@ -66,4 +66,9 @@
     <ProjectReference Include="..\..\src\RazorLight\RazorLight.csproj" />
   </ItemGroup>
 
+  <PropertyGroup>
+    <SignAssembly>true</SignAssembly>
+    <AssemblyOriginatorKeyFile>..\..\RazorLight.snk</AssemblyOriginatorKeyFile>
+  </PropertyGroup>
+
 </Project>
